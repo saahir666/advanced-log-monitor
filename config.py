@@ -1,5 +1,5 @@
 EMAIL_ADDRESS = "muaazch72@gmail.com"
-EMAIL_PASSWORD = "Pakistan007*"
+EMAIL_PASSWORD = "muaazch*"
 ALERT_RECEIVER = "receiver_email@gmail.com"
 
 
